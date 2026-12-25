@@ -1,0 +1,34 @@
+[
+  {
+    "source": "01_ready_en.txt",
+    "message": "Hi, we need the WhatsApp automation for our studio. Budget is Rs 18,000 and we want to start this week. Can we do a call tomorrow?"
+  },
+  {
+    "source": "02_ready_hi.txt",
+    "message": "Bhai catalog chahiye, budget Rs 12000 hai, is hafte shuru karna hai. Payment link bhejo, main ready hoon."
+  },
+  {
+    "source": "03_info_en.txt",
+    "message": "Can you share some examples of your work? What exactly is included in the automation package and how does it connect to WhatsApp?"
+  },
+  {
+    "source": "04_price_hi.txt",
+    "message": "Yaar yeh bahut zyada hai. Budget tight hai, thoda sasta kuch batao. Discount milega kya?"
+  },
+  {
+    "source": "05_notint_en.txt",
+    "message": "We already finalised someone else. Please stop messaging me and remove my number from your list."
+  },
+  {
+    "source": "06_info_hi.txt",
+    "message": "Landing page chahiye, kitne din lagega isme? Aur kya isme support milta hai?"
+  },
+  {
+    "source": "07_price_en.txt",
+    "message": "That quote is above what we planned to spend. Can you do it for half the price?"
+  },
+  {
+    "source": "08_ready_slots.txt",
+    "message": "Quote desk setup looks right. Price is fine, book the slot for this week. Where do I pay?"
+  }
+]

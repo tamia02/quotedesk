@@ -1,0 +1,13 @@
+{
+  "studio": "Vaslix",
+  "currency": "INR",
+  "services": {
+    "catalog": {"label": "Product catalog design", "from": 3500, "to": 9000},
+    "quote_desk": {"label": "Quote desk setup", "from": 6000, "to": 15000},
+    "automation": {"label": "WhatsApp / email automation", "from": 8000, "to": 25000},
+    "landing_page": {"label": "Landing page build", "from": 5000, "to": 12000}
+  },
+  "slots": ["Tue 4:00 PM", "Wed 11:30 AM", "Thu 6:00 PM"],
+  "nudge_hours": 24,
+  "nurture_hours": 72
+}
